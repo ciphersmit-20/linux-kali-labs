@@ -1,4 +1,4 @@
-# Linux & Kali Lab
+# Kali Linux Lab
 
 A hands-on Linux learning and experimentation repository covering Linux administration, Kali Linux troubleshooting, networking fundamentals, packet analysis, and local networking experiments.
 
